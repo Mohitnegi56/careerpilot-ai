@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+google-genai
+mcp
+fastmcp
+python-dotenv
+pypdf
+python-multipart
+passlib[bcrypt]
+python-jose[cryptography]
